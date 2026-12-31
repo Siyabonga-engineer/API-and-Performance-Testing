@@ -19,6 +19,8 @@ Application Programming Interface (API) Testing Using Tools Such as Postman and 
 ## Performance test
 The load test runs against a small website on my own computer, because you should never load test a system without permission.
 
+Including 3 Summary Reports for The Performance Testing and Load Testing, these Summary Reports include, a Summary Report for 1 User, 20 Users, and 100 users.
+
 ## How to run the API tests
 1. Import `restful_booker_tests.json` into Postman
 2. Run the requests from top to bottom
