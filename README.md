@@ -25,6 +25,9 @@ Including 3 Summary Reports for The Performance Testing and Load Testing, these 
 1. Import `restful_booker_tests.json` into Postman
 2. Run the requests from top to bottom
 
+## JavaScript Scripting 
+Each Request Consists of JavaScript which checks the API Automatically with the Result of PASSED OR FAILED (Uploaded Proof In my Repository).
+
 
 
 
